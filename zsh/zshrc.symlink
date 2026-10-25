@@ -83,7 +83,25 @@ alias "c=xclip"
 alias "v=xclip -o"
 
 
-alias "open=xdg-open"
+if grep -qi 'microsoft.*wsl2' /proc/sys/kernel/osrelease 2>/dev/null; then
+  open() {
+    if (( $# == 0 )); then
+      /mnt/c/Windows/explorer.exe
+      return
+    fi
+
+    if [[ -d "$1" ]]; then
+      (cd -- "$1" && /mnt/c/Windows/explorer.exe .)
+      return
+    fi
+
+    local windows_path
+    windows_path=$(wslpath -w "$1") || return
+    /mnt/c/Windows/explorer.exe "$windows_path"
+  }
+else
+  alias "open=xdg-open"
+fi
 
 # mergiraf requires glibc 2.39, which is not present everywhere
 # this function builds a docker wrapper image and runs it
