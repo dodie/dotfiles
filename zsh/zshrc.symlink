@@ -72,7 +72,9 @@ export FZF_DEFAULT_COMMAND='rg --files --no-ignore --hidden --follow --glob "!.g
 # To apply the command to CTRL-T as well
 export FZF_CTRL_T_COMMAND="$FZF_DEFAULT_COMMAND"
 
-. "$HOME/.asdf/asdf.sh"
+#. "$HOME/.asdf/asdf.sh"
+export PATH="${ASDF_DATA_DIR:-$HOME/.asdf}/shims:$PATH"
+
 
 alias vim=nvim
 export EDITOR=nvim
@@ -134,3 +136,6 @@ DOCKERFILE
 # Hint: run `showkey -a` to see what to bind.
 # https://stackoverflow.com/questions/21252419/in-zsh-how-do-you-bind-ctrlbackspace-to-delete-the-previous-word
 bindkey '^H' backward-kill-word
+
+# Created by `pipx` on 2026-07-20 18:27:51
+export PATH="$PATH:/home/david/.local/bin"
