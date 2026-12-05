@@ -3,8 +3,7 @@
 ## Windows Settings
 
 - Go to "Time & language > Language & region > Options" in Settings. Keep the English language, but change the Keyboard config to Hungarian. This way the language of Windows will be still English, but typing will be on a Hungarian layout.
-- Go to "Time and Language > Typing > Advanced Keyboard Settings" in Settings. Click 'Input Language Hotkeys'. Disable hotkeys for language selection.
-  - **TODO** It only disables Alt+Shift, not Win+Space.
+- "Go to Time & language → Language & region" in Settings. Under Preferred languages, find English, click the three dots and select Language options. Scroll down to Keyboards, and remove the US.
 - Right-click on the taskbar and select "Taskbar settings" to go to "Personalization > Taskbar" in Settings
   - Uncheck "Task view"
   - Uncheck "Widgets"
